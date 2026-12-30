@@ -1,19 +1,15 @@
-# Seja bem vindo ao meu perfil de desenvolvedor.
+# Eduardo Thiaki Yoshida
 
-Atualmente estou no meu último ano da faculdade Fiap.
+Desenvolvedor full stack focado em e-commerce. Construo lojas e apps com VTEX, VTEX IO e FastStore, do componente à API.
 
-Obrigado pela visita e fique a vontade para ver meus projetos e estudo!
-<!--
-**Thiaki/Thiaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[Ver meu portfólio](https://portifolio-thiaki.vercel.app/)**
 
-Here are some ideas to get you started:
+### Da vitrine ao banco de dados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Vitrine:** FastStore, React, Next.js, TypeScript
+- **Plataforma:** VTEX, VTEX IO, Store Framework, GraphQL
+- **API:** Node.js, NestJS, Express
+- **Dados:** MySQL, Prisma, Docker
+- **Mobile:** React Native, Expo
+
+[LinkedIn](https://www.linkedin.com/in/eduardo-thiaki-yoshida/) · [Portfólio](https://portifolio-thiaki.vercel.app/)
