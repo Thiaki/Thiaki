@@ -2,7 +2,7 @@
 
 Desenvolvedor full stack focado em e-commerce. Construo lojas e apps com VTEX, VTEX IO e FastStore, do componente à API.
 
-**[Ver meu portfólio](https://portifolio-thiaki.vercel.app/)**
+**[Ver meu portfólio](https://www.thiakiyoshida.com.br/)**
 
 ### Da vitrine ao banco de dados
 
@@ -12,4 +12,4 @@ Desenvolvedor full stack focado em e-commerce. Construo lojas e apps com VTEX, V
 - **Dados:** MySQL, Prisma, Docker
 - **Mobile:** React Native, Expo
 
-[LinkedIn](https://www.linkedin.com/in/eduardo-thiaki-yoshida/) · [Portfólio](https://portifolio-thiaki.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/eduardo-thiaki-yoshida/) · [Portfólio](https://www.thiakiyoshida.com.br//)
